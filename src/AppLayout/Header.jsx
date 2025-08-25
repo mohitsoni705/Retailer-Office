@@ -3,13 +3,13 @@ import { IoMdHelpCircleOutline } from 'react-icons/io';
 
 const Header = () => {
   return (
-    <div className="flex items-center w-full justify-between p-4 bg-black shadow-md border-gray-400 border" >
+    <div className="flex  items-center w-full  justify-between p-4 bg-black shadow-md border-[#2f3336ff] border" >
       {/* Search Input */}
       <div className="flex flex-1">
         <input
           type="text"
           placeholder="Search For Device"
-          className="w-full p-2 bg-black border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gray-500"/>
+          className="w-full p-2 bg-black border border-[#2f3336ff] rounded-md text-white"/>
       </div>
 
       {/* Help Icon List */}
@@ -39,7 +39,7 @@ const Header = () => {
           alt="User Avatar"
           className="w-10 h-10 rounded-full object-cover"
         />
-        <p className="text-gray-800 font-semibold text-white">Mohit Soni</p>
+        <p className="text-gray-800 font-semibold text-white hidden sm:block">Mohit Soni</p>
       </div>
     </div>
   );
